@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* Background */
+body{
+    background: linear-gradient(135deg,#141e30,#243b55,#6a11cb);
+    color:white;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff6ec4;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:120px 20px 40px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin:20px 0;
+    opacity:0.8;
+}
+
+/* Button */
+.btn{
+    padding:14px 28px;
+    border-radius:30px;
+    border:none;
+    background:linear-gradient(45deg,#ff6ec4,#7873f5);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Features */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+}
+
+/* Cards */
+.box{
+    width:260px;
+    padding:30px;
+    text-align:center;
+
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    opacity:0.7;
+}
+
+/* ===================== */
+/* 📱 MOBILE RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px){
+
+    header{
+        padding:15px 20px;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav{
+        display:flex;
+        gap:15px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:14px;
+    }
+
+    .hero{
+        padding-top:80px;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .btn{
+        padding:10px 20px;
+        font-size:14px;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .box{
+        width:90%;
+    }
+}
+
+/* 📱 Extra Small Devices */
+@media (max-width: 480px){
+
+    .hero h1{
+        font-size:24px;
+    }
+
+    .hero p{
+        font-size:13px;
+    }
+}
